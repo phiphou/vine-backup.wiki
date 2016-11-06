@@ -11,5 +11,5 @@ When referenced here, _credentials_ term refers to the ones you use when you sig
 
 - [x] Add likes Vines ([v1.1.0](https://github.com/phiphou/vine-backup/releases/tag/v1.1.0)) 
 - [x] Add other users Vines ([v1.2.0](https://github.com/phiphou/vine-backup/releases/tag/v1.2.0))
-- [ ] Export links list
+- [x] Export links list
 - [ ] Add likes from any user
